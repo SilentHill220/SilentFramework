@@ -1,0 +1,12 @@
+ID,Name,HP,Attack,Defense,Speed,CritRate,CritDamage,Desc
+int,string,int,list<int>,int,int,float,float,list<string>
+1,Warrior,1200,150|160,80,100,0.1,1.5,Frontline|melee|fighter
+2,Mage,800,220|230,50,105,0.15,1.75,High|burst|spell|caster
+3,Ranger,900,180|190,60,115,0.2,1.6,Agile|ranged|attacker
+4,Tank,1600,110|120,120,90,0.05,1.4,High|durability|protector
+5,Assassin,700,240|250,45,125,0.25,2,Backline|killer|with|stealth
+6,Cleric,950,120|130,70,100,0.08,1.5,Support|healer|with|buffs
+7,Paladin,1300,140|150,95,95,0.12,1.55,Holy|knight|hybrid|role
+8,Warlock,850,210|220,55,100,0.18,1.7,Damage|over|time|specialist
+9,Monk,1000,170|180,85,110,0.15,1.65,Balanced|fighter|with|combos
+10,Berserker,1100,200|210,65,105,0.1,1.8,Damage|increases|when|low|HP

@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: TestAssets
+  m_EditorClassIdentifier: 
+  m_GroupName: TestAssets
+  m_Data:
+    m_SerializedData: []
+  m_GUID: d35022c77d9b5334ebb681f77155c54e
+  m_SerializeEntries:
+  - m_GUID: 169bb6605a7f57d4da2576cc5440f254
+    m_Address: Textures/TestTex_4
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2b1828f1c7af43043bff140dbfffce30
+    m_Address: Textures/TestTex_9
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2bcc772f2fe73ac4a9567d494844c573
+    m_Address: Textures/TestTex_7
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 30774d4942a4cc74ba178c4da0dec76e
+    m_Address: Textures/TestTex_2
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4cb33ca8302920d47a53222a97e3814d
+    m_Address: Textures/TestTex_8
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5786a5fbcb58031489ece952ec5d1d9b
+    m_Address: Textures/TestTex_6
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 83d19fdeb9f59dc4dbaf95097875287a
+    m_Address: Textures/TestTex_10
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a5f71bc9c23597043857a9b7e2990130
+    m_Address: Textures/TestTex_1
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: aabcef43a91b8ed4f92a615a627d50a2
+    m_Address: Textures/TestTex_5
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ee478aafe1e3c1943878524585524e92
+    m_Address: Textures/TestTex_3
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f266dc8c23907fd469dd80ab89b401bc
+    m_Address: Prefabs/TestCube
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 0060b467b0347954abdd35a179ce5203, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: b57465555d5f815448f39d7057f679c0, type: 2}
